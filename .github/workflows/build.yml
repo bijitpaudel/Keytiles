@@ -29,7 +29,7 @@ jobs:
             android-sdk-platform-23 \
             android-sdk-build-tools \
             dalvik-exchange \
-            python3
+            python3 python3-numpy
 
       - name: Locate Android SDK
         run: |
