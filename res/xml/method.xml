@@ -1,0 +1,1 @@
+<input-method xmlns:android="http://schemas.android.com/apk/res/android" android:settingsActivity="com.bijit.keytiles.Setup"><subtype android:imeSubtypeMode="keyboard" android:imeSubtypeLocale="en_US"/></input-method>

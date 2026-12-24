@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.bijit.keytiles" android:versionCode="6" android:versionName="0.6">
+<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33"/>
+<application android:label="KeyTiles" android:icon="@drawable/icon" android:allowBackup="false">
+<activity android:name=".Setup" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<service android:name=".KT" android:exported="true" android:permission="android.permission.BIND_INPUT_METHOD"><intent-filter><action android:name="android.view.InputMethod"/></intent-filter><meta-data android:name="android.view.im" android:resource="@xml/method"/></service>
+</application></manifest>
